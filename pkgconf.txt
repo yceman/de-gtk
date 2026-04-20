@@ -1,0 +1,29 @@
+$ pkgconf --cflags libxml-2.0
+-IC:/msys64/ucrt64/include/libxml2
+$ pkgconf --cflags --static libxml-2.0
+-IC:/msys64/ucrt64/include/libxml2 -DLIBXML_STATIC
+$ pkgconf --cflags x264
+-DX264_API_IMPORTS
+$ pkgconf --cflags --static x264
+-DX264_API_IMPORTS -UX264_API_IMPORTS
+
+
+
+$ pkgconf --cflags gtk
+-IC:/msys64/ucrt64/include/gtk-4.0 -IC:/msys64/ucrt64/include/cairo -IC:/msys64/ucrt64/include/pango-1.0 -IC:/msys64/ucrt64/include/glib-2.0 -IC:\msys64\ucrt64\lib\glib-2.0\include -IC:/msys64/ucrt64/include/pixman-1 -IC:/msys64/ucrt64/include/freetype2 -IC:/msys64/ucrt64/include/libpng12
+$ pkgconf --cflags --static libxml-2.0
+-IC:/msys64/ucrt64/include/libxml2 -DLIBXML_STATIC
+$ pkgconf --cflags x264
+-DX264_API_IMPORTS
+$ pkgconf --cflags --static x264
+-DX264_API_IMPORTS -UX264_API_IMPORTS
+
+PATH:
+C:\msys64\ucrt64\lib\pkgconfig
+C:\msys64\ucrt64\share\pkgconfig
+C:\msys64\ucrt64\include
+C:\msys64\ucrt64\lib
+C:\msys64\ucrt64\bin
+
+
+gcc $(pkg-config --cflags gtk4) -o hello-world-gtk hello-world-gtk.c $(pkg-config --libs gtk4)
